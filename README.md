@@ -72,6 +72,8 @@ display(df)
 
 Databricks `.dbc` archives are treated as binary and skipped. Databricks Python notebooks (`.py` files with `# COMMAND ----------` separators) are included as-is.
 
+The script handles Databricks' injected runtime arguments gracefully — it won't crash when run inside a notebook cell. All CLI flags work normally when run from a terminal outside Databricks.
+
 ## Output format
 
 Each run produces a new timestamped file so you can track context across time:

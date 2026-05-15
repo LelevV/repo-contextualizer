@@ -358,7 +358,7 @@ def main():
         metavar="DIR",
         help="Additional directory names to exclude",
     )
-    args = parser.parse_args()
+    args, _ = parser.parse_known_args()
 
     root = Path.cwd()
     output_path = root / args.output
